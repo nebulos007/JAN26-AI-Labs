@@ -1,5 +1,3 @@
-def calculate_total_sales(filename):
-
 import csv
 
 class SalesAnalyzer:
